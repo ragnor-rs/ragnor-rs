@@ -62,4 +62,4 @@ Earlier: CTO at Weavers (B2B SaaS for schools), Head of Mobile at TalentTech, co
 
 Open to Founding Engineer, AI Engineer and Forward Deployed Engineer roles.
 
-Telegram: [@rennister](https://t.me/rennister) · [LinkedIn](https://www.linkedin.com/in/renat-sarymsakov)
+Telegram: [@rennister](https://t.me/rennister) · [LinkedIn](https://www.linkedin.com/in/renat-ai-engineer)

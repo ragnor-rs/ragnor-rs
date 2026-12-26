@@ -10,7 +10,7 @@ I work spec-first with supervised coding agents. I write the spec, direct the ag
 |---|---|---|
 | [DraftLex](https://draftlex.com) | Legal documents for a specific deal and jurisdiction, and a matched lawyer | Founding engineer: product, architecture, development, QA and releases |
 | [Dressmi](https://t.me/dressmiapp_bot) | Finds similar clothes on marketplaces from an outfit photo; 500,000+ products indexed | Sole engineer; working prototype in under 3 months |
-| B2B software vendor | Corporate site and lead analytics | Embedded with the client's team as the only developer: audit with 63 findings, roadmaps, CI/CD, releases, analytics moved into their own GitHub organisation |
+| B2B software vendor | Corporate site and lead analytics | Embedded with the client's team as the only developer: audit, roadmaps, CI/CD, releases, analytics moved into their own GitHub organisation |
 | [Zvuk (Zvooq)](https://zvuk.com) | Music streaming; 5 million app downloads by mid-2016 | Android team lead, five years on the product; built a player library that a partner embedded in its own app |
 | [Yasno](https://yasno.live) | Online therapy; 4.8 stars on 7,200+ App Store reviews | The mobile app, built with my studio inside the client's own repositories and store accounts |
 | [FL.ru](https://fl.ru) | Freelance marketplace | Head of Mobile: the Android and iOS app from scratch |
@@ -21,7 +21,7 @@ Earlier: CTO at Weavers (B2B SaaS for schools), Head of Mobile at TalentTech, co
 
 | Project | What it does | Worth a look |
 |---|---|---|
-| [main-brain](https://github.com/ragnor-rs/main-brain) | Contact status, draft replies and call briefs from a company's Telegram history | Every claim cites its source; scored on 41 published evaluation cases |
+| [main-brain](https://github.com/ragnor-rs/main-brain) | Contact status, draft replies and call briefs from a company's Telegram history | Every claim cites its source; scored on a published evaluation set |
 | [symptree](https://github.com/ragnor-rs/symptree) | Patient triage and booking for clinics, in Telegram | The model never makes a clinical decision: each answer is checked against a decision tree |
 | [angreal](https://github.com/ragnor-rs/angreal) | Runs a local LLM with tools, inside the folders and limits you grant | Approval before the tools you mark, and a log of every call; early stage |
 | [event-digest](https://github.com/ragnor-rs/event-digest) | Finds events in Telegram that fit your interests, city and free time | Plain code filters first and model answers are cached, so reruns are cheap |
